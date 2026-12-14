@@ -46,3 +46,6 @@
 
 ### 📫 Как со мной связаться
 
+- Email: **shadow.ich@yandex.ru**
+
+
