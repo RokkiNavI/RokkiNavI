@@ -1,15 +1,9 @@
-<h1 align="center">Привет, я <span style="color:#7F5AF0">RokkiNavI</span> 👋</h1>
-
-<h3 align="center">
-  Backend / Frontend Developer · Open Source Enthusiast · Coffee Driven ☕
-</h3>
-
 <p align="center">
-  <a href="https://github.com/RokkiNavI">
-    <img src="https://img.shields.io/badge/GitHub-your--username-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  <a href="https://github.com/Rokki_Navi">
+    <img src="https://img.shields.io/badge/GitHub-Rokki__Navi-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <a href="shadow.ich@yandex.ru">
-    <img src="https://img.shields.io/badge/Email-your.email%40example.com-EA4335?style=for-the-badge&logo=gmail" alt="Email" />
+  <a href="mailto:shadow.ich@yandex.ru">
+    <img src="https://img.shields.io/badge/Email-shadow.ich%40yandex.ru-EA4335?style=for-the-badge&logo=gmail" alt="Email" />
   </a>
 </p>
 
@@ -36,10 +30,10 @@
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=your-username&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com?user=Rokki_Navi&theme=tokyonight&hide_border=true"
     alt="GitHub streak"
     height="165"
-  /> 
+  />
 </p>
 
 ---
@@ -47,5 +41,4 @@
 ### 📫 Как со мной связаться
 
 - Email: **shadow.ich@yandex.ru**
-
-
+- GitLab: [@Rokki_Navi](https://gitlab.com/Rokki_Navi)
