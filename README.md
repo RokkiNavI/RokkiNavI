@@ -5,10 +5,10 @@
 </h3>
 
 <p align="center">
-  <a href="https://github.com/your-username">
+  <a href="https://github.com/RokkiNavI">
     <img src="https://img.shields.io/badge/GitHub-your--username-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:shadow.ich@yandex.ru">
     <img src="https://img.shields.io/badge/Email-your.email%40example.com-EA4335?style=for-the-badge&logo=gmail" alt="Email" />
   </a>
 </p>
